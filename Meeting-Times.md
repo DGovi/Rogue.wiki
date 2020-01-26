@@ -1,5 +1,3 @@
-Team meeting times 
-
 Friday, January 17th
 1:45-2:30
 
