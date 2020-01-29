@@ -3,7 +3,7 @@
 ###  What has been done
 
 * Discussed what we would be using for the core features
- * Laravel, PHP framework
+   * Laravel, PHP framework
 
 ### What we planned (backlog)
 
